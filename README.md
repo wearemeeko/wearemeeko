@@ -2,7 +2,7 @@
 
 UX and product designer for AI-enabled tools and products. I design from the first research question to screens people can click, and I build with an AI-assisted workflow.
 
-**Portfolio:** [vyztra.github.io/portfolio/ux.html](https://vyztra.github.io/portfolio/ux.html)
+**Portfolio:** [wearemeeko.github.io/portfolio/ux.html](https://wearemeeko.github.io/portfolio/ux.html)
 
 ## How I work
 
@@ -17,7 +17,7 @@ UX and product designer for AI-enabled tools and products. I design from the fir
 - **Research tool:** every claim labelled Proven, Likely or Missing; Proven has to survive a second read.
 - **Agency platform:** 26 recurring agency jobs folded into one app with 12 tools; clients never sign in.
 - **Find:** one search door to everything I make, honest about what it didn't search.
-- **NOXIE: PRIME CUT:** game jam entry, three playtests that rewrote the first minute. [Dev log](https://vyztra.github.io/noxie-prime-cut-devlog) · [Play it](https://justleonard.itch.io/noxie-prime-cut)
+- **NOXIE: PRIME CUT:** game jam entry, three playtests that rewrote the first minute. [Dev log](https://wearemeeko.github.io/noxie-prime-cut-devlog) · [Play it](https://justleonard.itch.io/noxie-prime-cut)
 
 ## Contact
 
